@@ -8,9 +8,12 @@
 [OpenCode](https://opencode.ai) V2 插件：在当前的 OpenCode 会话里直接操作其他机器上运行的
 OpenCode 服务器 —— 查看状态、创建会话、下发任务、收集结果，不用切换窗口。
 
-```text
-你 → 本地 OpenCode ──remote_send_task──▶ 远程 OpenCode（工作节点）──▶ 执行任务
-                   ◀──remote_collect_result / remote_wait── 结果
+```mermaid
+flowchart LR
+    U[你] -->|对话或 /remote| L[本地 OpenCode]
+    L -->|remote_send_task| R[远程 OpenCode]
+    L -->|remote_collect_result / remote_wait| R
+    R -->|状态、最终文本、工具调用| L
 ```
 
 ## 功能

@@ -9,9 +9,12 @@ An [OpenCode](https://opencode.ai) V2 plugin that lets one OpenCode session driv
 OpenCode servers running on your other machines — check their status, open sessions,
 dispatch work, and collect results — without leaving the conversation you are in.
 
-```text
-you → local OpenCode ──remote_send_task──▶ remote OpenCode (worker) ──▶ does the work
-                     ◀──remote_collect_result / remote_wait── result
+```mermaid
+flowchart LR
+    U[You] -->|chat or /remote| L[Local OpenCode]
+    L -->|remote_send_task| R[Remote OpenCode]
+    L -->|remote_collect_result / remote_wait| R
+    R -->|status, final text, tool calls| L
 ```
 
 ## Features
