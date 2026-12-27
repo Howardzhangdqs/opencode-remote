@@ -9,7 +9,7 @@
 OpenCode 服务器 —— 查看状态、创建会话、下发任务、收集结果，不用切换窗口。
 
 ```mermaid
-flowchart LR
+flowchart TB
     U[你] -->|对话或 /remote| L[本地 OpenCode]
     L -->|remote_send_task| R[远程 OpenCode]
     L -->|remote_collect_result / remote_wait| R

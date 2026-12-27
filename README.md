@@ -10,7 +10,7 @@ OpenCode servers running on your other machines — check their status, open ses
 dispatch work, and collect results — without leaving the conversation you are in.
 
 ```mermaid
-flowchart LR
+flowchart TB
     U[You] -->|chat or /remote| L[Local OpenCode]
     L -->|remote_send_task| R[Remote OpenCode]
     L -->|remote_collect_result / remote_wait| R
