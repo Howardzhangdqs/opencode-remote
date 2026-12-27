@@ -1,0 +1,4 @@
+node_modules/
+devices.json
+devices.jsonc
+*.bak

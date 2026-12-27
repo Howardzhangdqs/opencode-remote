@@ -1,0 +1,58 @@
+{
+  // 默认请求超时（毫秒），可按设备单独覆盖 timeoutMs
+  "defaultTimeoutMs": 15000,
+
+  "devices": {
+    // 设备名称可自定义（工具里的 device 参数使用这个名字）
+    "my-device": {
+      "address": "my-device", // Tailscale MagicDNS 短名
+      "port": 4096,
+      "username": "opencode", // OpenCode 服务器 Basic Auth 用户名固定为 opencode
+      "password": "CHANGE_ME",
+
+      // 以下均为可选：新会话的默认值
+      "directory": "/home/user/project",
+      "agent": "orchestrator",
+      "model": "example/deepseek-flash"
+    },
+
+    // 公网 / 内网裸 IPv4 地址
+    "public-server": {
+      "address": "203.0.113.10",
+      "port": 4096,
+      "username": "opencode",
+      "password": "CHANGE_ME"
+    },
+
+    // 域名
+    "domain-node": {
+      "address": "opencode.example.com",
+      "port": 4096,
+      "username": "opencode",
+      "password": "CHANGE_ME"
+    },
+
+    // 裸 IPv6 地址（会自动加 []）
+    "ipv6-node": {
+      "address": "2001:db8::10",
+      "port": 4096,
+      "username": "opencode",
+      "password": "CHANGE_ME"
+    },
+
+    // Tailscale MagicDNS FQDN（例如跨 tailnet 的共享节点）
+    "tailnet-node": {
+      "address": "gpu-node.example-tailnet.ts.net",
+      "port": 4096,
+      "username": "opencode",
+      "password": "CHANGE_ME"
+    },
+
+    // 也支持完整 URL：
+    // "remote-https": {
+    //   "url": "https://opencode.example.com",
+    //   "username": "opencode",
+    //   "password": "CHANGE_ME"
+    // }
+  }
+}

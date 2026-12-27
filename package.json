@@ -1,0 +1,45 @@
+{
+  "name": "opencode-remote",
+  "version": "0.1.0",
+  "description": "OpenCode V2 plugin to inspect, drive and collect results from other OpenCode servers",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "README.zh-CN.md",
+    "devices.example.jsonc",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "remote",
+    "distributed",
+    "tailscale"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Howardzhangdqs/opencode-remote.git"
+  },
+  "homepage": "https://github.com/Howardzhangdqs/opencode-remote#readme",
+  "bugs": {
+    "url": "https://github.com/Howardzhangdqs/opencode-remote/issues"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/client": "2.6.7",
+    "@opencode/plugin": "2.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
